@@ -1,0 +1,235 @@
+{
+  "main_missions": [
+    {
+      "id": "MM001",
+      "name": "新手的開始",
+      "description": "完成角色創建，開始你的冒險",
+      "order": 1,
+      "requirements": {
+        "type": "character_created",
+        "description": "創建角色"
+      },
+      "story": "歡迎來到這個世界！你的冒險才剛剛開始...",
+      "rewards": {
+        "exp": 100,
+        "gold": 500,
+        "items": [
+          {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "quantity": 5}
+        ]
+      },
+      "next_mission": "MM002"
+    },
+    {
+      "id": "MM002",
+      "name": "第一次工作",
+      "description": "完成一次工作賺取金幣",
+      "order": 2,
+      "requirements": {
+        "type": "complete_work",
+        "count": 1,
+        "description": "完成任意工作一次"
+      },
+      "story": "要在這個世界生存，首先需要學會賺錢...",
+      "rewards": {
+        "exp": 150,
+        "gold": 300
+      },
+      "next_mission": "MM003"
+    },
+    {
+      "id": "MM003",
+      "name": "探索世界",
+      "description": "進行三次探索",
+      "order": 3,
+      "requirements": {
+        "type": "complete_explore",
+        "count": 3,
+        "description": "完成探索三次"
+      },
+      "story": "這個世界很大，去探索看看吧！",
+      "rewards": {
+        "exp": 200,
+        "gold": 400,
+        "items": [
+          {"item_id": "IT_CONSUME_004", "item_name": "活力飲料", "quantity": 3}
+        ]
+      },
+      "next_mission": "MM004"
+    },
+    {
+      "id": "MM004",
+      "name": "第一次戰鬥",
+      "description": "擊敗第一個怪物",
+      "order": 4,
+      "requirements": {
+        "type": "defeat_monster",
+        "count": 1,
+        "description": "擊敗任意怪物一次"
+      },
+      "story": "冒險者必須學會戰鬥！去擊敗一個怪物吧！",
+      "rewards": {
+        "exp": 300,
+        "gold": 500,
+        "STR": 2,
+        "VIT": 2
+      },
+      "next_mission": "MM005"
+    },
+    {
+      "id": "MM005",
+      "name": "成為強者",
+      "description": "達到等級10",
+      "order": 5,
+      "requirements": {
+        "type": "reach_level",
+        "level": 10,
+        "description": "達到等級10"
+      },
+      "story": "你已經不再是新手了，是時候選擇自己的道路...",
+      "rewards": {
+        "exp": 500,
+        "gold": 1000,
+        "items": [
+          {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "quantity": 10},
+          {"item_id": "IT_CONSUME_003", "item_name": "魔力藥水", "quantity": 5}
+        ]
+      },
+      "next_mission": "MM006"
+    },
+    {
+      "id": "MM006",
+      "name": "職業的選擇",
+      "description": "完成一轉職業轉職",
+      "order": 6,
+      "requirements": {
+        "type": "job_transfer",
+        "tier": 1,
+        "description": "轉職為一轉職業"
+      },
+      "story": "你已經找到了自己的道路，繼續變強吧！",
+      "rewards": {
+        "exp": 1000,
+        "gold": 2000,
+        "HP": 50,
+        "MP": 20,
+        "AP": 50
+      },
+      "next_mission": "MM007"
+    },
+    {
+      "id": "MM007",
+      "name": "探索新世界",
+      "description": "發現三個新村莊",
+      "order": 7,
+      "requirements": {
+        "type": "discover_village",
+        "count": 3,
+        "description": "發現三個新村莊"
+      },
+      "story": "這個世界還有很多未知的地方等著你去探索...",
+      "rewards": {
+        "exp": 1500,
+        "gold": 3000,
+        "items": [
+          {"item_id": "IT_CONSUME_005", "item_name": "經驗書", "quantity": 3}
+        ]
+      },
+      "next_mission": "MM008"
+    },
+    {
+      "id": "MM008",
+      "name": "變得更強",
+      "description": "達到等級30",
+      "order": 8,
+      "requirements": {
+        "type": "reach_level",
+        "level": 30,
+        "description": "達到等級30"
+      },
+      "story": "你已經很強了，但這還不夠...",
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "STR": 5,
+        "AGI": 5,
+        "VIT": 5,
+        "INT": 5,
+        "DEX": 5,
+        "LUK": 5
+      },
+      "next_mission": "MM009"
+    },
+    {
+      "id": "MM009",
+      "name": "進階之路",
+      "description": "完成二轉職業轉職",
+      "order": 9,
+      "requirements": {
+        "type": "job_transfer",
+        "tier": 2,
+        "description": "轉職為二轉職業"
+      },
+      "story": "你已經踏入了高手的領域！",
+      "rewards": {
+        "exp": 3000,
+        "gold": 10000,
+        "HP": 100,
+        "MP": 50,
+        "AP": 100,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "quantity": 1},
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "quantity": 1},
+          {"item_id": "IT_RARE_003", "item_name": "智力果實", "quantity": 1}
+        ]
+      },
+      "next_mission": "MM010"
+    },
+    {
+      "id": "MM010",
+      "name": "挑戰大魔王",
+      "description": "擊敗一個大魔王",
+      "order": 10,
+      "requirements": {
+        "type": "defeat_boss",
+        "count": 1,
+        "description": "擊敗任意大魔王一次"
+      },
+      "story": "是時候挑戰真正的強者了！",
+      "rewards": {
+        "exp": 5000,
+        "gold": 20000,
+        "HP": 200,
+        "MP": 100,
+        "STR": 10,
+        "AGI": 10,
+        "VIT": 10,
+        "INT": 10,
+        "DEX": 10,
+        "LUK": 10
+      },
+      "next_mission": "MM011"
+    },
+    {
+      "id": "MM011",
+      "name": "傳說的開始",
+      "description": "達到等級50",
+      "order": 11,
+      "requirements": {
+        "type": "reach_level",
+        "level": 50,
+        "description": "達到等級50"
+      },
+      "story": "你已經成為傳說中的強者！但冒險永無止境...",
+      "rewards": {
+        "exp": 10000,
+        "gold": 50000,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "quantity": 5},
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "quantity": 5},
+          {"item_id": "IT_RARE_003", "item_name": "智力果實", "quantity": 5}
+        ]
+      },
+      "next_mission": null
+    }
+  ]
+}

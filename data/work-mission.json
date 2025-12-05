@@ -1,0 +1,237 @@
+{
+  "work_missions": [
+    {
+      "id": "WM001",
+      "work_id": "W001",
+      "name": "幫忙找遺失的商品",
+      "description": "客人說找不到某個商品，幫忙找到它",
+      "mission_type": "simple",
+      "success_probability": 0.70,
+      "rewards": {
+        "gold": 50,
+        "exp": 20,
+        "message": "你成功找到了商品，客人很開心！"
+      },
+      "failure_penalty": {
+        "message": "你沒找到商品，客人生氣地離開了"
+      }
+    },
+    {
+      "id": "WM002",
+      "work_id": "W001",
+      "name": "遇到奧客",
+      "description": "遇到奧客找麻煩",
+      "mission_type": "choice",
+      "choices": [
+        {
+          "option": "A. 耐心應對",
+          "result": {
+            "success": true,
+            "gold": 100,
+            "exp": 30,
+            "INT": 1,
+            "message": "你耐心地處理了客訴，店長很滿意"
+          }
+        },
+        {
+          "option": "B. 直接對罵",
+          "result": {
+            "success": false,
+            "gold": -50,
+            "message": "你和客人吵了起來，被店長扣錢"
+          }
+        }
+      ]
+    },
+    {
+      "id": "WM003",
+      "work_id": "W002",
+      "name": "搬運重物",
+      "description": "需要搬運特別重的家具",
+      "mission_type": "stat_check",
+      "required_stat": {"STR": 20},
+      "success_rewards": {
+        "gold": 200,
+        "exp": 50,
+        "STR": 2,
+        "VIT": 1,
+        "message": "你成功搬運了重物，獲得額外獎勵！"
+      },
+      "failure_rewards": {
+        "gold": 50,
+        "message": "你的力量不夠，只能搬運輕的物品"
+      }
+    },
+    {
+      "id": "WM004",
+      "work_id": "W003",
+      "name": "遇到不配合的店家",
+      "description": "有店家不願意繳保護費",
+      "mission_type": "choice",
+      "choices": [
+        {
+          "option": "A. 威脅他",
+          "result": {
+            "success": true,
+            "gold": 300,
+            "exp": 40,
+            "STR": 2,
+            "message": "店家被你的氣勢嚇到，乖乖繳錢"
+          }
+        },
+        {
+          "option": "B. 好好溝通",
+          "result": {
+            "success": true,
+            "gold": 150,
+            "exp": 30,
+            "INT": 1,
+            "message": "店家被你說服，繳了一半的錢"
+          }
+        }
+      ]
+    },
+    {
+      "id": "WM005",
+      "work_id": "W003",
+      "name": "遇到敵對幫派",
+      "description": "遇到敵對幫派挑釁",
+      "mission_type": "battle",
+      "enemy": {
+        "monster_id": "M002",
+        "monster_name": "街頭混混",
+        "count": 2
+      },
+      "success_rewards": {
+        "gold": 400,
+        "exp": 80,
+        "STR": 3,
+        "message": "你擊退了敵對幫派，提升了威望！"
+      }
+    },
+    {
+      "id": "WM006",
+      "work_id": "W004",
+      "name": "處理鬧事的客人",
+      "description": "有醉客在店裡鬧事",
+      "mission_type": "choice",
+      "choices": [
+        {
+          "option": "A. 動手趕走",
+          "result": {
+            "success": true,
+            "gold": 200,
+            "exp": 35,
+            "STR": 2,
+            "message": "你把醉客趕了出去，大家鼓掌"
+          }
+        },
+        {
+          "option": "B. 報警處理",
+          "result": {
+            "success": true,
+            "gold": 100,
+            "exp": 20,
+            "message": "警察來處理了，但有點丟臉"
+          }
+        }
+      ]
+    },
+    {
+      "id": "WM007",
+      "work_id": "W005",
+      "name": "整理古書",
+      "description": "發現一本古老的書籍需要小心整理",
+      "mission_type": "stat_check",
+      "required_stat": {"INT": 25},
+      "success_rewards": {
+        "gold": 150,
+        "exp": 80,
+        "INT": 3,
+        "message": "你仔細整理了古書，學到了不少知識"
+      },
+      "failure_rewards": {
+        "gold": 50,
+        "exp": 20,
+        "message": "你看不懂古書的內容"
+      }
+    },
+    {
+      "id": "WM008",
+      "work_id": "W006",
+      "name": "學生問難題",
+      "description": "學生問了一個很難的問題",
+      "mission_type": "stat_check",
+      "required_stat": {"INT": 35},
+      "success_rewards": {
+        "gold": 300,
+        "exp": 100,
+        "INT": 4,
+        "message": "你成功解答了難題，學生和家長都很滿意"
+      },
+      "failure_rewards": {
+        "gold": 100,
+        "exp": 30,
+        "message": "你答不出來，有點尷尬"
+      }
+    },
+    {
+      "id": "WM009",
+      "work_id": "W007",
+      "name": "時間緊迫的送貨",
+      "description": "需要在限時內送達",
+      "mission_type": "stat_check",
+      "required_stat": {"AGI": 30},
+      "success_rewards": {
+        "gold": 250,
+        "exp": 60,
+        "AGI": 3,
+        "message": "你及時送達，獲得額外獎金"
+      },
+      "failure_rewards": {
+        "gold": 80,
+        "exp": 20,
+        "message": "你送達時已經遲到了"
+      }
+    },
+    {
+      "id": "WM010",
+      "work_id": "W008",
+      "name": "服務VIP客人",
+      "description": "有VIP客人光臨，需要完美服務",
+      "mission_type": "simple",
+      "success_probability": 0.65,
+      "rewards": {
+        "gold": 200,
+        "exp": 50,
+        "AGI": 2,
+        "INT": 1,
+        "message": "VIP客人很滿意你的服務"
+      },
+      "failure_penalty": {
+        "gold": 50,
+        "message": "服務出了點小差錯，但還好沒大問題"
+      }
+    },
+    {
+      "id": "WM011",
+      "work_id": "W009",
+      "name": "協助緊急手術",
+      "description": "需要協助醫生進行緊急手術",
+      "mission_type": "stat_check",
+      "required_stat": {"INT": 40, "VIT": 30},
+      "success_rewards": {
+        "gold": 350,
+        "exp": 120,
+        "INT": 4,
+        "VIT": 2,
+        "message": "手術成功，你學到了寶貴的經驗"
+      },
+      "failure_rewards": {
+        "gold": 100,
+        "exp": 30,
+        "message": "你只能在旁邊打下手"
+      }
+    }
+  ]
+}

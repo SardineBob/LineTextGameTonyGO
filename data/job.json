@@ -1,0 +1,331 @@
+{
+  "jobs": [
+    {
+      "id": "J001",
+      "name": "高中生",
+      "tier": 0,
+      "description": "只是一名普通高中生，還在尋找自己的道路",
+      "is_initial": true,
+      "level_up_bonus": {
+        "HP": {"min": 15, "max": 25},
+        "MP": {"min": 3, "max": 8},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 1, "max": 3},
+        "AGI": {"min": 1, "max": 3},
+        "VIT": {"min": 1, "max": 3},
+        "INT": {"min": 1, "max": 3},
+        "DEX": {"min": 1, "max": 3},
+        "LUK": {"min": 0, "max": 2}
+      },
+      "next_jobs": ["J002", "J003", "J004", "J005"]
+    },
+    {
+      "id": "J002",
+      "name": "8+9",
+      "tier": 1,
+      "description": "力量型職業，擅長物理攻擊",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 10,
+        "STR": 30,
+        "description": "等級達到10級，STR達到30"
+      },
+      "transfer_mission_id": "JM002",
+      "level_up_bonus": {
+        "HP": {"min": 20, "max": 35},
+        "MP": {"min": 2, "max": 5},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 3, "max": 6},
+        "AGI": {"min": 1, "max": 2},
+        "VIT": {"min": 2, "max": 4},
+        "INT": {"min": 0, "max": 1},
+        "DEX": {"min": 1, "max": 2},
+        "LUK": {"min": 0, "max": 1}
+      },
+      "next_jobs": ["J006", "J007"]
+    },
+    {
+      "id": "J003",
+      "name": "書呆子",
+      "tier": 1,
+      "description": "知識型職業，擅長魔法攻擊",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 10,
+        "INT": 30,
+        "description": "等級達到10級，INT達到30"
+      },
+      "transfer_mission_id": "JM003",
+      "level_up_bonus": {
+        "HP": {"min": 15, "max": 25},
+        "MP": {"min": 8, "max": 15},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 0, "max": 1},
+        "AGI": {"min": 1, "max": 2},
+        "VIT": {"min": 1, "max": 2},
+        "INT": {"min": 4, "max": 7},
+        "DEX": {"min": 1, "max": 2},
+        "LUK": {"min": 0, "max": 1}
+      },
+      "next_jobs": ["J008", "J009", "J010"]
+    },
+    {
+      "id": "J004",
+      "name": "小偷",
+      "tier": 1,
+      "description": "敏捷型職業，擅長閃避與速度",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 10,
+        "AGI": 30,
+        "description": "等級達到10級，AGI達到30"
+      },
+      "transfer_mission_id": "JM004",
+      "level_up_bonus": {
+        "HP": {"min": 12, "max": 20},
+        "MP": {"min": 3, "max": 7},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 1, "max": 3},
+        "AGI": {"min": 4, "max": 7},
+        "VIT": {"min": 1, "max": 2},
+        "INT": {"min": 1, "max": 2},
+        "DEX": {"min": 2, "max": 4},
+        "LUK": {"min": 1, "max": 3}
+      },
+      "next_jobs": ["J011", "J012"]
+    },
+    {
+      "id": "J005",
+      "name": "女僕",
+      "tier": 1,
+      "description": "輔助型職業，平衡發展",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 10,
+        "VIT": 25,
+        "INT": 20,
+        "description": "等級達到10級，VIT達到25，INT達到20"
+      },
+      "transfer_mission_id": "JM005",
+      "level_up_bonus": {
+        "HP": {"min": 18, "max": 28},
+        "MP": {"min": 5, "max": 10},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 1, "max": 2},
+        "AGI": {"min": 2, "max": 3},
+        "VIT": {"min": 2, "max": 4},
+        "INT": {"min": 2, "max": 4},
+        "DEX": {"min": 1, "max": 3},
+        "LUK": {"min": 1, "max": 2}
+      },
+      "next_jobs": ["J013", "J010"]
+    },
+    {
+      "id": "J006",
+      "name": "角頭",
+      "tier": 2,
+      "description": "力量+防禦型，8+9的進階職業",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "STR": 70,
+        "VIT": 50,
+        "description": "等級達到30級，STR達到70，VIT達到50"
+      },
+      "transfer_mission_id": "JM006",
+      "level_up_bonus": {
+        "HP": {"min": 30, "max": 45},
+        "MP": {"min": 2, "max": 5},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 4, "max": 8},
+        "AGI": {"min": 1, "max": 2},
+        "VIT": {"min": 4, "max": 7},
+        "INT": {"min": 0, "max": 1},
+        "DEX": {"min": 1, "max": 2},
+        "LUK": {"min": 0, "max": 1}
+      },
+      "next_jobs": []
+    },
+    {
+      "id": "J007",
+      "name": "林正英",
+      "tier": 2,
+      "description": "力量+攻擊型，8+9的進階職業",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "STR": 80,
+        "DEX": 40,
+        "description": "等級達到30級，STR達到80，DEX達到40"
+      },
+      "transfer_mission_id": "JM007",
+      "level_up_bonus": {
+        "HP": {"min": 25, "max": 38},
+        "MP": {"min": 2, "max": 5},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 5, "max": 9},
+        "AGI": {"min": 1, "max": 3},
+        "VIT": {"min": 2, "max": 4},
+        "INT": {"min": 0, "max": 1},
+        "DEX": {"min": 2, "max": 4},
+        "LUK": {"min": 0, "max": 2}
+      },
+      "next_jobs": []
+    },
+    {
+      "id": "J008",
+      "name": "量子力學教授",
+      "tier": 2,
+      "description": "魔法+攻擊型，擅長火、毒類技能",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "INT": 80,
+        "description": "等級達到30級，INT達到80"
+      },
+      "transfer_mission_id": "JM008",
+      "level_up_bonus": {
+        "HP": {"min": 15, "max": 25},
+        "MP": {"min": 12, "max": 20},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 0, "max": 1},
+        "AGI": {"min": 1, "max": 2},
+        "VIT": {"min": 1, "max": 2},
+        "INT": {"min": 6, "max": 10},
+        "DEX": {"min": 1, "max": 3},
+        "LUK": {"min": 0, "max": 1}
+      },
+      "next_jobs": []
+    },
+    {
+      "id": "J009",
+      "name": "社畜工程師",
+      "tier": 2,
+      "description": "魔法+速度型，擅長風類技能",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "INT": 70,
+        "AGI": 50,
+        "description": "等級達到30級，INT達到70，AGI達到50"
+      },
+      "transfer_mission_id": "JM009",
+      "level_up_bonus": {
+        "HP": {"min": 15, "max": 23},
+        "MP": {"min": 10, "max": 18},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 0, "max": 1},
+        "AGI": {"min": 3, "max": 5},
+        "VIT": {"min": 1, "max": 2},
+        "INT": {"min": 5, "max": 8},
+        "DEX": {"min": 2, "max": 4},
+        "LUK": {"min": 0, "max": 1}
+      },
+      "next_jobs": []
+    },
+    {
+      "id": "J010",
+      "name": "小護士",
+      "tier": 2,
+      "description": "魔法+輔助類，擅長治療、增益類技能",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "INT": 60,
+        "VIT": 40,
+        "description": "等級達到30級，INT達到60，VIT達到40"
+      },
+      "transfer_mission_id": "JM010",
+      "level_up_bonus": {
+        "HP": {"min": 20, "max": 30},
+        "MP": {"min": 10, "max": 16},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 0, "max": 1},
+        "AGI": {"min": 1, "max": 3},
+        "VIT": {"min": 3, "max": 5},
+        "INT": {"min": 4, "max": 7},
+        "DEX": {"min": 1, "max": 3},
+        "LUK": {"min": 1, "max": 2}
+      },
+      "next_jobs": []
+    },
+    {
+      "id": "J011",
+      "name": "忍者",
+      "tier": 2,
+      "description": "敏捷型，擅長連續普通攻擊，閃避率高",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "AGI": 80,
+        "description": "等級達到30級，AGI達到80"
+      },
+      "transfer_mission_id": "JM011",
+      "level_up_bonus": {
+        "HP": {"min": 12, "max": 20},
+        "MP": {"min": 3, "max": 8},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 2, "max": 4},
+        "AGI": {"min": 6, "max": 10},
+        "VIT": {"min": 1, "max": 2},
+        "INT": {"min": 1, "max": 2},
+        "DEX": {"min": 3, "max": 5},
+        "LUK": {"min": 1, "max": 3}
+      },
+      "next_jobs": []
+    },
+    {
+      "id": "J012",
+      "name": "刺客",
+      "tier": 2,
+      "description": "敏捷+爆擊型，擅長快速爆擊",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "AGI": 70,
+        "LUK": 50,
+        "description": "等級達到30級，AGI達到70，LUK達到50"
+      },
+      "transfer_mission_id": "JM012",
+      "level_up_bonus": {
+        "HP": {"min": 10, "max": 18},
+        "MP": {"min": 3, "max": 7},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 2, "max": 4},
+        "AGI": {"min": 5, "max": 8},
+        "VIT": {"min": 1, "max": 2},
+        "INT": {"min": 1, "max": 2},
+        "DEX": {"min": 2, "max": 4},
+        "LUK": {"min": 3, "max": 6}
+      },
+      "next_jobs": []
+    },
+    {
+      "id": "J013",
+      "name": "鳳姐",
+      "tier": 2,
+      "description": "輔助型，擅長增益技能",
+      "is_initial": false,
+      "transfer_condition": {
+        "level": 30,
+        "VIT": 60,
+        "INT": 40,
+        "LUK": 30,
+        "description": "等級達到30級，VIT達到60，INT達到40，LUK達到30"
+      },
+      "transfer_mission_id": "JM013",
+      "level_up_bonus": {
+        "HP": {"min": 22, "max": 32},
+        "MP": {"min": 6, "max": 12},
+        "AP": {"min": 1, "max": 20},
+        "STR": {"min": 1, "max": 2},
+        "AGI": {"min": 2, "max": 3},
+        "VIT": {"min": 3, "max": 6},
+        "INT": {"min": 3, "max": 5},
+        "DEX": {"min": 1, "max": 3},
+        "LUK": {"min": 2, "max": 4}
+      },
+      "next_jobs": []
+    }
+  ]
+}

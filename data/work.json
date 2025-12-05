@@ -1,0 +1,159 @@
+{
+  "works": [
+    {
+      "id": "W001",
+      "name": "便利商店打工",
+      "village_id": "V001",
+      "description": "在便利商店打工賺取金幣",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 50, "max": 100},
+        "exp": {"min": 10, "max": 20}
+      },
+      "trigger_mission_probability": 0.15,
+      "possible_missions": ["WM001", "WM002"]
+    },
+    {
+      "id": "W002",
+      "name": "搬家工人",
+      "village_id": "V001",
+      "description": "幫忙搬家賺取金幣，可能增加體力",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 80, "max": 150},
+        "exp": {"min": 15, "max": 30},
+        "stat_bonus": {
+          "probability": 0.10,
+          "STR": {"min": 1, "max": 2},
+          "VIT": {"min": 1, "max": 2}
+        }
+      },
+      "trigger_mission_probability": 0.10,
+      "possible_missions": ["WM003"]
+    },
+    {
+      "id": "W003",
+      "name": "收保護費",
+      "village_id": "V002",
+      "description": "跟著大哥收保護費賺錢",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 150, "max": 300},
+        "exp": {"min": 20, "max": 40},
+        "stat_bonus": {
+          "probability": 0.15,
+          "STR": {"min": 1, "max": 3},
+          "VIT": {"min": 1, "max": 2}
+        }
+      },
+      "trigger_mission_probability": 0.20,
+      "possible_missions": ["WM004", "WM005"]
+    },
+    {
+      "id": "W004",
+      "name": "看場子",
+      "village_id": "V002",
+      "description": "在夜店看場子",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 120, "max": 250},
+        "exp": {"min": 15, "max": 35},
+        "stat_bonus": {
+          "probability": 0.12,
+          "STR": {"min": 1, "max": 2},
+          "VIT": {"min": 1, "max": 3}
+        }
+      },
+      "trigger_mission_probability": 0.18,
+      "possible_missions": ["WM006"]
+    },
+    {
+      "id": "W005",
+      "name": "圖書館助理",
+      "village_id": "V003",
+      "description": "在圖書館整理書籍",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 60, "max": 120},
+        "exp": {"min": 25, "max": 50},
+        "stat_bonus": {
+          "probability": 0.15,
+          "INT": {"min": 1, "max": 3}
+        }
+      },
+      "trigger_mission_probability": 0.12,
+      "possible_missions": ["WM007"]
+    },
+    {
+      "id": "W006",
+      "name": "家教老師",
+      "village_id": "V003",
+      "description": "當家教賺取金幣",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 100, "max": 200},
+        "exp": {"min": 30, "max": 60},
+        "stat_bonus": {
+          "probability": 0.18,
+          "INT": {"min": 2, "max": 4}
+        }
+      },
+      "trigger_mission_probability": 0.10,
+      "possible_missions": ["WM008"]
+    },
+    {
+      "id": "W007",
+      "name": "跑腿送貨",
+      "village_id": "V004",
+      "description": "送貨賺取金幣",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 80, "max": 160},
+        "exp": {"min": 18, "max": 35},
+        "stat_bonus": {
+          "probability": 0.12,
+          "AGI": {"min": 1, "max": 3},
+          "DEX": {"min": 1, "max": 2}
+        }
+      },
+      "trigger_mission_probability": 0.15,
+      "possible_missions": ["WM009"]
+    },
+    {
+      "id": "W008",
+      "name": "咖啡店服務生",
+      "village_id": "V005",
+      "description": "在日式咖啡店當服務生",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 70, "max": 140},
+        "exp": {"min": 20, "max": 40},
+        "stat_bonus": {
+          "probability": 0.10,
+          "AGI": {"min": 1, "max": 2},
+          "INT": {"min": 1, "max": 2}
+        }
+      },
+      "trigger_mission_probability": 0.12,
+      "possible_missions": ["WM010"]
+    },
+    {
+      "id": "W009",
+      "name": "護士助手",
+      "village_id": "V006",
+      "description": "在醫院當護士助手",
+      "ap_cost": 5,
+      "rewards": {
+        "gold": {"min": 90, "max": 180},
+        "exp": {"min": 25, "max": 50},
+        "stat_bonus": {
+          "probability": 0.15,
+          "INT": {"min": 1, "max": 3},
+          "VIT": {"min": 1, "max": 2}
+        }
+      },
+      "trigger_mission_probability": 0.10,
+      "possible_missions": ["WM011"]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "items": [
+    {
+      "id": "IT_CONSUME_001",
+      "name": "治療藥水",
+      "category": "消耗品",
+      "type": "heal",
+      "rarity": "普通",
+      "description": "恢復100點HP",
+      "effects": {
+        "HP_restore": 100
+      },
+      "price": {
+        "buy": 50,
+        "sell": 25
+      },
+      "usable_in_battle": true,
+      "village_ids": ["V001", "V002", "V003", "V004", "V005"]
+    },
+    {
+      "id": "IT_CONSUME_002",
+      "name": "高級治療藥水",
+      "category": "消耗品",
+      "type": "heal",
+      "rarity": "罕見",
+      "description": "恢復300點HP",
+      "effects": {
+        "HP_restore": 300
+      },
+      "price": {
+        "buy": 150,
+        "sell": 75
+      },
+      "usable_in_battle": true,
+      "village_ids": ["V006"]
+    },
+    {
+      "id": "IT_CONSUME_003",
+      "name": "魔力藥水",
+      "category": "消耗品",
+      "type": "heal",
+      "rarity": "普通",
+      "description": "恢復50點MP",
+      "effects": {
+        "MP_restore": 50
+      },
+      "price": {
+        "buy": 80,
+        "sell": 40
+      },
+      "usable_in_battle": true,
+      "village_ids": ["V001", "V003", "V005"]
+    },
+    {
+      "id": "IT_CONSUME_004",
+      "name": "活力飲料",
+      "category": "消耗品",
+      "type": "heal",
+      "rarity": "普通",
+      "description": "恢復50點AP",
+      "effects": {
+        "AP_restore": 50
+      },
+      "price": {
+        "buy": 100,
+        "sell": 50
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V001", "V002"]
+    },
+    {
+      "id": "IT_CONSUME_005",
+      "name": "經驗書",
+      "category": "消耗品",
+      "type": "exp",
+      "rarity": "罕見",
+      "description": "獲得500點經驗值",
+      "effects": {
+        "EXP_gain": 500
+      },
+      "price": {
+        "buy": 500,
+        "sell": 250
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V003"]
+    },
+    {
+      "id": "IT_CONSUME_006",
+      "name": "力量藥水",
+      "category": "消耗品",
+      "type": "buff",
+      "rarity": "罕見",
+      "description": "暫時增加10點STR，持續10分鐘",
+      "effects": {
+        "STR_temp": 10,
+        "duration_minutes": 10
+      },
+      "price": {
+        "buy": 200,
+        "sell": 100
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V002"]
+    },
+    {
+      "id": "IT_CONSUME_007",
+      "name": "敏捷藥水",
+      "category": "消耗品",
+      "type": "buff",
+      "rarity": "罕見",
+      "description": "暫時增加10點AGI，持續10分鐘",
+      "effects": {
+        "AGI_temp": 10,
+        "duration_minutes": 10
+      },
+      "price": {
+        "buy": 200,
+        "sell": 100
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V004"]
+    },
+    {
+      "id": "IT_CONSUME_008",
+      "name": "智力藥水",
+      "category": "消耗品",
+      "type": "buff",
+      "rarity": "罕見",
+      "description": "暫時增加10點INT，持續10分鐘",
+      "effects": {
+        "INT_temp": 10,
+        "duration_minutes": 10
+      },
+      "price": {
+        "buy": 200,
+        "sell": 100
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V003", "V005"]
+    },
+    {
+      "id": "IT_CONSUME_009",
+      "name": "校園便當",
+      "category": "消耗品",
+      "type": "buff",
+      "rarity": "普通",
+      "description": "暫時增加5點INT和5點VIT，持續5分鐘",
+      "effects": {
+        "INT_temp": 5,
+        "VIT_temp": 5,
+        "duration_minutes": 5
+      },
+      "price": {
+        "buy": 150,
+        "sell": 75
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V003"]
+    },
+    {
+      "id": "IT_CONSUME_010",
+      "name": "高麗菜",
+      "category": "消耗品",
+      "type": "heal",
+      "rarity": "普通",
+      "description": "恢復30點HP",
+      "effects": {
+        "HP_restore": 30
+      },
+      "price": {
+        "buy": 10,
+        "sell": 5
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V008"]
+    },
+    {
+      "id": "IT_RARE_001",
+      "name": "力量果實",
+      "category": "消耗品",
+      "type": "permanent_stat",
+      "rarity": "稀有",
+      "description": "永久增加5點STR",
+      "effects": {
+        "STR_permanent": 5
+      },
+      "price": {
+        "buy": 5000,
+        "sell": 2500
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_RARE_002",
+      "name": "敏捷果實",
+      "category": "消耗品",
+      "type": "permanent_stat",
+      "rarity": "稀有",
+      "description": "永久增加5點AGI",
+      "effects": {
+        "AGI_permanent": 5
+      },
+      "price": {
+        "buy": 5000,
+        "sell": 2500
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_RARE_003",
+      "name": "智力果實",
+      "category": "消耗品",
+      "type": "permanent_stat",
+      "rarity": "稀有",
+      "description": "永久增加5點INT",
+      "effects": {
+        "INT_permanent": 5
+      },
+      "price": {
+        "buy": 5000,
+        "sell": 2500
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_MAT_001",
+      "name": "史萊姆膠",
+      "category": "材料",
+      "type": "material",
+      "rarity": "普通",
+      "description": "史萊姆的黏液，可以賣錢",
+      "effects": {},
+      "price": {
+        "buy": null,
+        "sell": 10
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_MAT_002",
+      "name": "破損的刀",
+      "category": "材料",
+      "type": "material",
+      "rarity": "普通",
+      "description": "破舊的刀子，可以賣錢",
+      "effects": {},
+      "price": {
+        "buy": null,
+        "sell": 20
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_MAT_003",
+      "name": "警棍",
+      "category": "材料",
+      "type": "material",
+      "rarity": "普通",
+      "description": "警衛的警棍，可以賣錢",
+      "effects": {},
+      "price": {
+        "buy": null,
+        "sell": 30
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_MAT_004",
+      "name": "哥布林的耳朵",
+      "category": "材料",
+      "type": "material",
+      "rarity": "罕見",
+      "description": "哥布林的耳朵，可能某個任務需要",
+      "effects": {},
+      "price": {
+        "buy": null,
+        "sell": 50
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_MAT_005",
+      "name": "野狼的毛皮",
+      "category": "材料",
+      "type": "material",
+      "rarity": "罕見",
+      "description": "野狼的毛皮，可能某個任務需要",
+      "effects": {},
+      "price": {
+        "buy": null,
+        "sell": 60
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_MAT_006",
+      "name": "骷髏的骨頭",
+      "category": "材料",
+      "type": "material",
+      "rarity": "罕見",
+      "description": "骷髏戰士的骨頭",
+      "effects": {},
+      "price": {
+        "buy": null,
+        "sell": 70
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_MAT_007",
+      "name": "蜘蛛絲",
+      "category": "材料",
+      "type": "material",
+      "rarity": "罕見",
+      "description": "巨大蜘蛛的蜘蛛絲",
+      "effects": {},
+      "price": {
+        "buy": null,
+        "sell": 80
+      },
+      "usable_in_battle": false,
+      "village_ids": []
+    },
+    {
+      "id": "IT_SPECIAL_001",
+      "name": "數碼暴龍機",
+      "category": "任務道具",
+      "type": "quest_item",
+      "rarity": "史詩",
+      "description": "神秘的數碼暴龍機，似乎可以開啟通往數碼世界的大門",
+      "effects": {
+        "unlock_village": "V009"
+      },
+      "price": {
+        "buy": null,
+        "sell": null
+      },
+      "usable_in_battle": false,
+      "cannot_sell": true,
+      "cannot_drop": true,
+      "village_ids": []
+    },
+    {
+      "id": "IT_SPECIAL_002",
+      "name": "勇氣徽章",
+      "category": "消耗品",
+      "type": "trait_change",
+      "rarity": "傳說",
+      "description": "使用後可以將特質改變為「勇氣」",
+      "effects": {
+        "change_trait": "勇氣"
+      },
+      "price": {
+        "buy": 10000,
+        "sell": 5000
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V009"]
+    },
+    {
+      "id": "IT_SPECIAL_003",
+      "name": "友情徽章",
+      "category": "消耗品",
+      "type": "trait_change",
+      "rarity": "傳說",
+      "description": "使用後可以將特質改變為「友情」",
+      "effects": {
+        "change_trait": "友情"
+      },
+      "price": {
+        "buy": 10000,
+        "sell": 5000
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V009"]
+    },
+    {
+      "id": "IT_SPECIAL_004",
+      "name": "知識徽章",
+      "category": "消耗品",
+      "type": "trait_change",
+      "rarity": "傳說",
+      "description": "使用後可以將特質改變為「知識」",
+      "effects": {
+        "change_trait": "知識"
+      },
+      "price": {
+        "buy": 10000,
+        "sell": 5000
+      },
+      "usable_in_battle": false,
+      "village_ids": ["V009"]
+    }
+  ]
+}

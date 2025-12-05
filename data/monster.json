@@ -1,0 +1,383 @@
+{
+  "monsters": [
+    {
+      "id": "M001",
+      "name": "史萊姆",
+      "type": "普通怪物",
+      "level": 1,
+      "attributes": {
+        "HP": 50,
+        "STR": 5,
+        "AGI": 3,
+        "VIT": 5,
+        "INT": 2,
+        "DEX": 3,
+        "LUK": 1
+      },
+      "encounter_probability": 0.30,
+      "village_ids": ["V001"],
+      "rewards": {
+        "exp": {"min": 10, "max": 20},
+        "gold": {"min": 5, "max": 15},
+        "items": [
+          {"item_id": "IT_MAT_001", "item_name": "史萊姆膠", "probability": 0.50}
+        ],
+        "stat_bonus": {
+          "probability": 0.10,
+          "stats": [
+            {"stat": "HP", "value": {"min": 5, "max": 10}},
+            {"stat": "VIT", "value": {"min": 1, "max": 2}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M002",
+      "name": "街頭混混",
+      "type": "普通怪物",
+      "level": 5,
+      "attributes": {
+        "HP": 100,
+        "STR": 15,
+        "AGI": 8,
+        "VIT": 12,
+        "INT": 3,
+        "DEX": 8,
+        "LUK": 5
+      },
+      "encounter_probability": 0.25,
+      "village_ids": ["V001", "V002"],
+      "rewards": {
+        "exp": {"min": 30, "max": 50},
+        "gold": {"min": 20, "max": 40},
+        "items": [
+          {"item_id": "IT_MAT_002", "item_name": "破損的刀", "probability": 0.30}
+        ],
+        "stat_bonus": {
+          "probability": 0.12,
+          "stats": [
+            {"stat": "STR", "value": {"min": 1, "max": 3}},
+            {"stat": "VIT", "value": {"min": 1, "max": 2}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M003",
+      "name": "警衛",
+      "type": "普通怪物",
+      "level": 8,
+      "attributes": {
+        "HP": 120,
+        "STR": 18,
+        "AGI": 12,
+        "VIT": 15,
+        "INT": 5,
+        "DEX": 10,
+        "LUK": 3
+      },
+      "encounter_probability": 0.20,
+      "village_ids": ["V001"],
+      "rewards": {
+        "exp": {"min": 50, "max": 80},
+        "gold": {"min": 30, "max": 60},
+        "items": [
+          {"item_id": "IT_MAT_003", "item_name": "警棍", "probability": 0.25}
+        ],
+        "stat_bonus": {
+          "probability": 0.15,
+          "stats": [
+            {"stat": "STR", "value": {"min": 1, "max": 3}},
+            {"stat": "DEX", "value": {"min": 1, "max": 2}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M004",
+      "name": "哥布林",
+      "type": "普通怪物",
+      "level": 10,
+      "attributes": {
+        "HP": 150,
+        "STR": 20,
+        "AGI": 15,
+        "VIT": 18,
+        "INT": 8,
+        "DEX": 12,
+        "LUK": 8
+      },
+      "encounter_probability": 0.25,
+      "village_ids": ["V001"],
+      "rewards": {
+        "exp": {"min": 80, "max": 120},
+        "gold": {"min": 50, "max": 100},
+        "items": [
+          {"item_id": "IT_MAT_004", "item_name": "哥布林的耳朵", "probability": 0.40}
+        ],
+        "stat_bonus": {
+          "probability": 0.15,
+          "stats": [
+            {"stat": "STR", "value": {"min": 2, "max": 4}},
+            {"stat": "AGI", "value": {"min": 1, "max": 3}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M005",
+      "name": "野狼",
+      "type": "普通怪物",
+      "level": 12,
+      "attributes": {
+        "HP": 180,
+        "STR": 22,
+        "AGI": 25,
+        "VIT": 20,
+        "INT": 5,
+        "DEX": 18,
+        "LUK": 10
+      },
+      "encounter_probability": 0.20,
+      "village_ids": ["V001"],
+      "rewards": {
+        "exp": {"min": 100, "max": 150},
+        "gold": {"min": 60, "max": 120},
+        "items": [
+          {"item_id": "IT_MAT_005", "item_name": "野狼的毛皮", "probability": 0.45}
+        ],
+        "stat_bonus": {
+          "probability": 0.18,
+          "stats": [
+            {"stat": "AGI", "value": {"min": 2, "max": 4}},
+            {"stat": "DEX", "value": {"min": 1, "max": 3}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M006",
+      "name": "骷髏戰士",
+      "type": "普通怪物",
+      "level": 15,
+      "attributes": {
+        "HP": 200,
+        "STR": 28,
+        "AGI": 18,
+        "VIT": 25,
+        "INT": 10,
+        "DEX": 15,
+        "LUK": 5
+      },
+      "encounter_probability": 0.18,
+      "village_ids": ["V001", "V010"],
+      "rewards": {
+        "exp": {"min": 120, "max": 180},
+        "gold": {"min": 80, "max": 150},
+        "items": [
+          {"item_id": "IT_MAT_006", "item_name": "骷髏的骨頭", "probability": 0.35}
+        ],
+        "stat_bonus": {
+          "probability": 0.20,
+          "stats": [
+            {"stat": "STR", "value": {"min": 2, "max": 5}},
+            {"stat": "VIT", "value": {"min": 2, "max": 4}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M007",
+      "name": "巨大蜘蛛",
+      "type": "普通怪物",
+      "level": 18,
+      "attributes": {
+        "HP": 250,
+        "STR": 25,
+        "AGI": 30,
+        "VIT": 22,
+        "INT": 12,
+        "DEX": 25,
+        "LUK": 8
+      },
+      "encounter_probability": 0.15,
+      "village_ids": ["V001"],
+      "rewards": {
+        "exp": {"min": 150, "max": 220},
+        "gold": {"min": 100, "max": 180},
+        "items": [
+          {"item_id": "IT_MAT_007", "item_name": "蜘蛛絲", "probability": 0.50},
+          {"item_id": "IT_MAT_008", "item_name": "毒囊", "probability": 0.25}
+        ],
+        "stat_bonus": {
+          "probability": 0.22,
+          "stats": [
+            {"stat": "AGI", "value": {"min": 3, "max": 5}},
+            {"stat": "DEX", "value": {"min": 2, "max": 4}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M008",
+      "name": "獸人戰士",
+      "type": "普通怪物",
+      "level": 20,
+      "attributes": {
+        "HP": 300,
+        "STR": 35,
+        "AGI": 20,
+        "VIT": 30,
+        "INT": 8,
+        "DEX": 18,
+        "LUK": 10
+      },
+      "encounter_probability": 0.12,
+      "village_ids": ["V001", "V002"],
+      "rewards": {
+        "exp": {"min": 180, "max": 250},
+        "gold": {"min": 120, "max": 200},
+        "items": [
+          {"item_id": "IT_MAT_009", "item_name": "獸人的戰斧", "probability": 0.30}
+        ],
+        "stat_bonus": {
+          "probability": 0.25,
+          "stats": [
+            {"stat": "STR", "value": {"min": 3, "max": 6}},
+            {"stat": "VIT", "value": {"min": 2, "max": 5}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "M011",
+      "name": "殭屍",
+      "type": "普通怪物",
+      "level": 25,
+      "attributes": {
+        "HP": 350,
+        "STR": 40,
+        "AGI": 10,
+        "VIT": 35,
+        "INT": 5,
+        "DEX": 8,
+        "LUK": 3
+      },
+      "encounter_probability": 0.10,
+      "village_ids": ["V010"],
+      "rewards": {
+        "exp": {"min": 250, "max": 350},
+        "gold": {"min": 150, "max": 250},
+        "items": [
+          {"item_id": "IT_MAT_011", "item_name": "殭屍的符咒", "probability": 0.35}
+        ],
+        "stat_bonus": {
+          "probability": 0.28,
+          "stats": [
+            {"stat": "VIT", "value": {"min": 3, "max": 7}},
+            {"stat": "HP", "value": {"min": 10, "max": 20}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "BOSS001",
+      "name": "火龍",
+      "type": "大魔王",
+      "level": 50,
+      "attributes": {
+        "HP": 5000,
+        "STR": 80,
+        "AGI": 40,
+        "VIT": 70,
+        "INT": 60,
+        "DEX": 50,
+        "LUK": 30
+      },
+      "encounter_probability": 0.01,
+      "village_ids": ["V001"],
+      "rewards": {
+        "exp": {"min": 3000, "max": 5000},
+        "gold": {"min": 2000, "max": 5000},
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "火龍之鱗", "probability": 0.80},
+          {"item_id": "IT_RARE_002", "item_name": "火龍之心", "probability": 0.30}
+        ],
+        "stat_bonus": {
+          "probability": 0.80,
+          "stats": [
+            {"stat": "HP", "value": {"min": 50, "max": 100}},
+            {"stat": "STR", "value": {"min": 10, "max": 20}},
+            {"stat": "INT", "value": {"min": 10, "max": 20}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "BOSS002",
+      "name": "暗黑魔王",
+      "type": "大魔王",
+      "level": 60,
+      "attributes": {
+        "HP": 6000,
+        "STR": 70,
+        "AGI": 50,
+        "VIT": 80,
+        "INT": 90,
+        "DEX": 60,
+        "LUK": 40
+      },
+      "encounter_probability": 0.008,
+      "village_ids": ["V010"],
+      "rewards": {
+        "exp": {"min": 4000, "max": 6000},
+        "gold": {"min": 3000, "max": 6000},
+        "items": [
+          {"item_id": "IT_RARE_003", "item_name": "暗黑之核", "probability": 0.80},
+          {"item_id": "IT_RARE_004", "item_name": "魔王的王冠", "probability": 0.25}
+        ],
+        "stat_bonus": {
+          "probability": 0.85,
+          "stats": [
+            {"stat": "HP", "value": {"min": 60, "max": 120}},
+            {"stat": "INT", "value": {"min": 15, "max": 25}},
+            {"stat": "VIT", "value": {"min": 10, "max": 20}}
+          ]
+        }
+      }
+    },
+    {
+      "id": "BOSS003",
+      "name": "泰坦巨人",
+      "type": "大魔王",
+      "level": 70,
+      "attributes": {
+        "HP": 8000,
+        "STR": 100,
+        "AGI": 30,
+        "VIT": 90,
+        "INT": 40,
+        "DEX": 50,
+        "LUK": 20
+      },
+      "encounter_probability": 0.005,
+      "village_ids": ["V001"],
+      "rewards": {
+        "exp": {"min": 5000, "max": 8000},
+        "gold": {"min": 4000, "max": 8000},
+        "items": [
+          {"item_id": "IT_RARE_005", "item_name": "泰坦之錘", "probability": 0.75},
+          {"item_id": "IT_RARE_006", "item_name": "巨人的心臟", "probability": 0.30}
+        ],
+        "stat_bonus": {
+          "probability": 0.90,
+          "stats": [
+            {"stat": "HP", "value": {"min": 80, "max": 150}},
+            {"stat": "STR", "value": {"min": 20, "max": 30}},
+            {"stat": "VIT", "value": {"min": 15, "max": 25}}
+          ]
+        }
+      }
+    }
+  ]
+}

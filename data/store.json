@@ -1,0 +1,170 @@
+{
+  "stores": [
+    {
+      "id": "S001",
+      "village_id": "V001",
+      "village_name": "新手村",
+      "description": "新手村的雜貨店",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_003", "item_name": "魔力藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_004", "item_name": "活力飲料", "stock": 999}
+      ],
+      "special_stock": {
+        "probability": 0.05,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "stock": 1},
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "stock": 1}
+        ]
+      }
+    },
+    {
+      "id": "S002",
+      "village_id": "V002",
+      "village_name": "艋舺",
+      "description": "艋舺的黑市商店",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_004", "item_name": "活力飲料", "stock": 999},
+        {"item_id": "IT_CONSUME_006", "item_name": "力量藥水", "stock": 50}
+      ],
+      "special_stock": {
+        "probability": 0.08,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "stock": 2},
+          {"item_id": "IT_CONSUME_006", "item_name": "力量藥水", "stock": 10}
+        ]
+      }
+    },
+    {
+      "id": "S003",
+      "village_id": "V003",
+      "village_name": "成大",
+      "description": "成大的校園福利社",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_003", "item_name": "魔力藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_008", "item_name": "智力藥水", "stock": 50},
+        {"item_id": "IT_CONSUME_009", "item_name": "校園便當", "stock": 100},
+        {"item_id": "IT_CONSUME_005", "item_name": "經驗書", "stock": 20}
+      ],
+      "special_stock": {
+        "probability": 0.06,
+        "items": [
+          {"item_id": "IT_RARE_003", "item_name": "智力果實", "stock": 2}
+        ]
+      }
+    },
+    {
+      "id": "S004",
+      "village_id": "V004",
+      "village_name": "地下組織",
+      "description": "地下組織的秘密商店",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_007", "item_name": "敏捷藥水", "stock": 50}
+      ],
+      "special_stock": {
+        "probability": 0.10,
+        "items": [
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "stock": 3}
+        ]
+      }
+    },
+    {
+      "id": "S005",
+      "village_id": "V005",
+      "village_name": "日式咖啡店",
+      "description": "日式咖啡店的商品",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_003", "item_name": "魔力藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_007", "item_name": "敏捷藥水", "stock": 30},
+        {"item_id": "IT_CONSUME_008", "item_name": "智力藥水", "stock": 30}
+      ],
+      "special_stock": {
+        "probability": 0.05,
+        "items": [
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "stock": 1},
+          {"item_id": "IT_RARE_003", "item_name": "智力果實", "stock": 1}
+        ]
+      }
+    },
+    {
+      "id": "S006",
+      "village_id": "V006",
+      "village_name": "三軍總醫院",
+      "description": "三軍總醫院的藥局",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_002", "item_name": "高級治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_003", "item_name": "魔力藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_004", "item_name": "活力飲料", "stock": 999}
+      ],
+      "special_stock": {
+        "probability": 0.07,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "stock": 1},
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "stock": 1},
+          {"item_id": "IT_RARE_003", "item_name": "智力果實", "stock": 1}
+        ]
+      }
+    },
+    {
+      "id": "S007",
+      "village_id": "V007",
+      "village_name": "模型店",
+      "description": "喬老師的模型店",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 50},
+        {"item_id": "IT_CONSUME_006", "item_name": "力量藥水", "stock": 20},
+        {"item_id": "IT_CONSUME_007", "item_name": "敏捷藥水", "stock": 20},
+        {"item_id": "IT_CONSUME_008", "item_name": "智力藥水", "stock": 20}
+      ],
+      "special_stock": {
+        "probability": 0.15,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "stock": 2},
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "stock": 2},
+          {"item_id": "IT_RARE_003", "item_name": "智力果實", "stock": 2}
+        ]
+      }
+    },
+    {
+      "id": "S008",
+      "village_id": "V008",
+      "village_name": "菜市場",
+      "description": "傳統菜市場",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_010", "item_name": "高麗菜", "stock": 999}
+      ],
+      "special_stock": {
+        "probability": 0.02,
+        "items": [
+          {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 5}
+        ]
+      }
+    },
+    {
+      "id": "S009",
+      "village_id": "V009",
+      "village_name": "數碼世界",
+      "description": "數碼世界的神秘商店",
+      "regular_items": [
+        {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "stock": 999},
+        {"item_id": "IT_CONSUME_003", "item_name": "魔力藥水", "stock": 999},
+        {"item_id": "IT_SPECIAL_002", "item_name": "勇氣徽章", "stock": 5},
+        {"item_id": "IT_SPECIAL_003", "item_name": "友情徽章", "stock": 5},
+        {"item_id": "IT_SPECIAL_004", "item_name": "知識徽章", "stock": 5}
+      ],
+      "special_stock": {
+        "probability": 0.20,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "stock": 3},
+          {"item_id": "IT_RARE_002", "item_name": "敏捷果實", "stock": 3},
+          {"item_id": "IT_RARE_003", "item_name": "智力果實", "stock": 3}
+        ]
+      }
+    }
+  ]
+}

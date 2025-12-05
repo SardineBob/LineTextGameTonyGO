@@ -1,0 +1,136 @@
+{
+  "attributes": {
+    "comment": "基礎屬性計算公式 - 根據 STR, AGI, VIT, INT, DEX, LUK 計算衍生屬性",
+    "ATK": {
+      "formula": "STR * 2 + AGI * 0.5 + DEX * 0.3",
+      "description": "物理攻擊力 = 力量(大量) + 速度(少量) + 靈活(少量)"
+    },
+    "DEF": {
+      "formula": "STR * 1.5 + VIT * 2",
+      "description": "物理防禦力 = 力量(大量) + 體質(大量)"
+    },
+    "MATK": {
+      "formula": "INT * 3 + DEX * 0.2",
+      "description": "魔法攻擊力 = 智力(大量) + 靈活(少量)"
+    },
+    "MDEF": {
+      "formula": "INT * 2 + VIT * 1.5",
+      "description": "魔法防禦力 = 智力(大量) + 體質(中量)"
+    },
+    "FLEE": {
+      "formula": "AGI * 3 + VIT * 0.5 + LUK * 0.5",
+      "description": "閃避率 = 速度(大量) + 體質(少量) + 幸運(少量)"
+    },
+    "CRIT": {
+      "formula": "LUK * 3 + AGI * 0.5 + STR * 0.3 + INT * 0.3 + DEX * 0.5",
+      "description": "爆擊率 = 幸運(大量) + 速度(少量) + 力量(少量) + 智力(少量) + 靈活(少量)"
+    },
+    "ASPD": {
+      "formula": "math.floor(1 + 998 * ((0.7 * AGI + 0.3 * DEX) / 999) ** 2)",
+      "description": "攻擊速度 = 速度(大量) + 靈活(中量)"
+    }
+  },
+  "damage": {
+    "comment": "傷害計算公式",
+    "physical_damage": {
+      "formula": "max(1, (ATK_attacker - DEF_defender * 0.5) * (1 + STR_attacker * 0.01))",
+      "description": "物理傷害 = (攻擊方ATK - 防守方DEF*0.5) * (1 + 攻擊方STR*1%)"
+    },
+    "magic_damage": {
+      "formula": "max(1, (MATK_attacker - MDEF_defender * 0.5) * (1 + INT_attacker * 0.01))",
+      "description": "魔法傷害 = (攻擊方MATK - 防守方MDEF*0.5) * (1 + 攻擊方INT*1%)"
+    }
+  },
+  "battle": {
+    "comment": "戰鬥相關計算",
+    "attack_count": {
+      "formula": "math.floor(1 + 4 * ((0.7 * AGI + 0.3 * DEX) / 999) ** 2)",
+      "min": 1,
+      "max": 5,
+      "description": "每回合攻擊次數 = floor(ASPD / 50) + 1，最少1次，最多5次"
+    },
+    "crit_chance": {
+      "formula": "min(80, CRIT / 10)",
+      "description": "爆擊機率(%) = min(80, CRIT / 10)，爆擊傷害 * 2"
+    },
+    "dodge_chance": {
+      "formula": "min(50, FLEE / 10)",
+      "description": "閃避機率(%) = min(50, FLEE / 10)，閃避成功則傷害為0"
+    }
+  },
+  "trait_bonus": {
+    "comment": "特質系統加成比例",
+    "勇氣": {
+      "STR": 0.20,
+      "AGI": 0.10,
+      "VIT": 0.20,
+      "INT": -0.05,
+      "DEX": 0.05,
+      "LUK": -0.05
+    },
+    "友情": {
+      "STR": 0.10,
+      "AGI": 0.10,
+      "VIT": 0.15,
+      "INT": 0.05,
+      "DEX": 0.00,
+      "LUK": 0.10
+    },
+    "愛心": {
+      "STR": 0.00,
+      "AGI": -0.05,
+      "VIT": 0.20,
+      "INT": 0.15,
+      "DEX": 0.00,
+      "LUK": 0.15
+    },
+    "知識": {
+      "STR": -0.10,
+      "AGI": 0.00,
+      "VIT": 0.00,
+      "INT": 0.25,
+      "DEX": 0.05,
+      "LUK": 0.00
+    },
+    "純真": {
+      "STR": 0.00,
+      "AGI": 0.15,
+      "VIT": 0.10,
+      "INT": -0.10,
+      "DEX": 0.05,
+      "LUK": 0.20
+    },
+    "誠實": {
+      "STR": 0.10,
+      "AGI": 0.00,
+      "VIT": 0.15,
+      "INT": 0.05,
+      "DEX": -0.05,
+      "LUK": 0.10
+    },
+    "希望": {
+      "STR": 0.00,
+      "AGI": 0.00,
+      "VIT": 0.20,
+      "INT": 0.05,
+      "DEX": 0.00,
+      "LUK": 0.25
+    },
+    "光明": {
+      "STR": 0.10,
+      "AGI": 0.10,
+      "VIT": 0.15,
+      "INT": 0.15,
+      "DEX": 0.00,
+      "LUK": 0.20
+    },
+    "溫柔": {
+      "STR": -0.05,
+      "AGI": 0.00,
+      "VIT": 0.15,
+      "INT": 0.05,
+      "DEX": 0.10,
+      "LUK": 0.10
+    }
+  }
+}

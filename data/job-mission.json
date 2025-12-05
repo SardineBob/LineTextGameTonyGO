@@ -1,0 +1,252 @@
+{
+  "job_missions": [
+    {
+      "id": "JM002",
+      "job_id": "J002",
+      "job_name": "8+9",
+      "mission_type": "battle",
+      "description": "證明你的力量，擊敗三個混混",
+      "requirements": {
+        "type": "defeat_monsters",
+        "monsters": [
+          {"monster_id": "M002", "monster_name": "街頭混混", "count": 3}
+        ]
+      },
+      "rewards": {
+        "exp": 500,
+        "gold": 1000,
+        "message": "你已經證明了自己的實力，成功轉職為8+9！"
+      }
+    },
+    {
+      "id": "JM003",
+      "job_id": "J003",
+      "job_name": "書呆子",
+      "mission_type": "quiz",
+      "description": "回答三個知識問題",
+      "requirements": {
+        "type": "answer_questions",
+        "questions": [
+          {
+            "question": "Python 是什麼類型的程式語言？",
+            "options": ["A. 編譯型", "B. 直譯型", "C. 組合語言", "D. 機器語言"],
+            "correct_answer": "B"
+          },
+          {
+            "question": "以下哪個不是物件導向的三大特性？",
+            "options": ["A. 封裝", "B. 繼承", "C. 多型", "D. 遞迴"],
+            "correct_answer": "D"
+          },
+          {
+            "question": "資料庫中的 SQL 代表什麼？",
+            "options": ["A. Standard Query Language", "B. Structured Query Language", "C. Simple Query Language", "D. System Query Language"],
+            "correct_answer": "B"
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 500,
+        "gold": 1000,
+        "message": "你的知識得到了認可，成功轉職為書呆子！"
+      }
+    },
+    {
+      "id": "JM004",
+      "job_id": "J004",
+      "job_name": "小偷",
+      "mission_type": "battle",
+      "description": "在不被發現的情況下完成偷竊任務",
+      "requirements": {
+        "type": "defeat_monsters",
+        "monsters": [
+          {"monster_id": "M003", "monster_name": "警衛", "count": 2}
+        ],
+        "special": "需要 AGI >= 30"
+      },
+      "rewards": {
+        "exp": 500,
+        "gold": 1500,
+        "message": "你的敏捷身手無人能及，成功轉職為小偷！"
+      }
+    },
+    {
+      "id": "JM005",
+      "job_id": "J005",
+      "job_name": "女僕",
+      "mission_type": "service",
+      "description": "完成三次完美的服務工作",
+      "requirements": {
+        "type": "complete_works",
+        "work_types": ["服務生", "清潔工", "料理助手"],
+        "count": 3
+      },
+      "rewards": {
+        "exp": 500,
+        "gold": 1000,
+        "message": "你的服務態度獲得了讚賞，成功轉職為女僕！"
+      }
+    },
+    {
+      "id": "JM006",
+      "job_id": "J006",
+      "job_name": "角頭",
+      "mission_type": "battle",
+      "description": "擊敗地盤上的挑戰者",
+      "requirements": {
+        "type": "defeat_monsters",
+        "monsters": [
+          {"monster_id": "M010", "monster_name": "外地角頭", "count": 1}
+        ]
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你已經是這條街的老大，成功轉職為角頭！"
+      }
+    },
+    {
+      "id": "JM007",
+      "job_id": "J007",
+      "job_name": "林正英",
+      "mission_type": "battle",
+      "description": "降伏邪靈",
+      "requirements": {
+        "type": "defeat_monsters",
+        "monsters": [
+          {"monster_id": "M011", "monster_name": "殭屍", "count": 5}
+        ]
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你已經掌握了降妖除魔的技巧，成功轉職為林正英！"
+      }
+    },
+    {
+      "id": "JM008",
+      "job_id": "J008",
+      "job_name": "量子力學教授",
+      "mission_type": "quiz",
+      "description": "通過高級知識測試",
+      "requirements": {
+        "type": "answer_questions",
+        "questions": [
+          {
+            "question": "薛丁格的貓是用來說明量子力學的哪個概念？",
+            "options": ["A. 波粒二象性", "B. 疊加態", "C. 測不準原理", "D. 量子糾纏"],
+            "correct_answer": "B"
+          },
+          {
+            "question": "以下哪個是火元素的代表符號？",
+            "options": ["A. H2O", "B. O2", "C. CO2", "D. 燃燒反應"],
+            "correct_answer": "D"
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你已經掌握了高深的知識，成功轉職為量子力學教授！"
+      }
+    },
+    {
+      "id": "JM009",
+      "job_id": "J009",
+      "job_name": "社畜工程師",
+      "mission_type": "quiz",
+      "description": "在時限內完成程式除錯任務",
+      "requirements": {
+        "type": "answer_questions",
+        "questions": [
+          {
+            "question": "以下哪個是常見的版本控制系統？",
+            "options": ["A. Git", "B. Word", "C. Excel", "D. PowerPoint"],
+            "correct_answer": "A"
+          },
+          {
+            "question": "敏捷開發中的 Sprint 通常多長？",
+            "options": ["A. 1天", "B. 1-4週", "C. 半年", "D. 1年"],
+            "correct_answer": "B"
+          }
+        ]
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你已經是資深工程師了，成功轉職為社畜工程師！"
+      }
+    },
+    {
+      "id": "JM010",
+      "job_id": "J010",
+      "job_name": "小護士",
+      "mission_type": "service",
+      "description": "成功治療10名傷患",
+      "requirements": {
+        "type": "heal_count",
+        "count": 10,
+        "description": "使用治療技能或道具治療其他玩家"
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你的醫術得到了認可，成功轉職為小護士！"
+      }
+    },
+    {
+      "id": "JM011",
+      "job_id": "J011",
+      "job_name": "忍者",
+      "mission_type": "battle",
+      "description": "完成暗殺任務",
+      "requirements": {
+        "type": "defeat_monsters",
+        "monsters": [
+          {"monster_id": "M015", "monster_name": "目標人物", "count": 1}
+        ],
+        "special": "需要使用連續攻擊擊敗"
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你已經是影之殺手，成功轉職為忍者！"
+      }
+    },
+    {
+      "id": "JM012",
+      "job_id": "J012",
+      "job_name": "刺客",
+      "mission_type": "battle",
+      "description": "用一擊必殺完成任務",
+      "requirements": {
+        "type": "defeat_monsters",
+        "monsters": [
+          {"monster_id": "M016", "monster_name": "練習靶", "count": 3}
+        ],
+        "special": "需要使用爆擊傷害擊敗"
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你的爆擊技巧已經爐火純青，成功轉職為刺客！"
+      }
+    },
+    {
+      "id": "JM013",
+      "job_id": "J013",
+      "job_name": "鳳姐",
+      "mission_type": "service",
+      "description": "展現完美的服務與輔助能力",
+      "requirements": {
+        "type": "buff_count",
+        "count": 20,
+        "description": "為其他玩家施加增益效果"
+      },
+      "rewards": {
+        "exp": 2000,
+        "gold": 5000,
+        "message": "你的輔助能力無人能及，成功轉職為鳳姐！"
+      }
+    }
+  ]
+}

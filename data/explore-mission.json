@@ -1,0 +1,185 @@
+{
+  "explore_missions": [
+    {
+      "id": "EM001",
+      "explore_id": "E001",
+      "name": "遇到神秘老人",
+      "description": "你遇到一位神秘的老人，他似乎有話要說",
+      "mission_type": "story",
+      "story": "老人：「年輕人，這個世界比你想像的還要危險，要小心啊！」",
+      "rewards": {
+        "exp": 50,
+        "gold": 50,
+        "message": "你從老人的話中得到了啟發"
+      }
+    },
+    {
+      "id": "EM002",
+      "explore_id": "E001",
+      "name": "發現寶箱",
+      "description": "你發現了一個寶箱",
+      "mission_type": "simple",
+      "success_probability": 0.80,
+      "rewards": {
+        "gold": 200,
+        "exp": 30,
+        "items": [
+          {"item_id": "IT_CONSUME_001", "item_name": "治療藥水", "quantity": 3}
+        ],
+        "message": "你成功打開了寶箱！"
+      },
+      "failure_penalty": {
+        "message": "寶箱是陷阱！你受到了一些傷害",
+        "HP_damage": 50
+      }
+    },
+    {
+      "id": "EM003",
+      "explore_id": "E002",
+      "name": "採集藥草",
+      "description": "你發現了一些稀有藥草",
+      "mission_type": "collect",
+      "rewards": {
+        "exp": 40,
+        "items": [
+          {"item_id": "IT_MAT_005", "item_name": "野狼的毛皮", "quantity": 1}
+        ],
+        "message": "你採集到了稀有藥草"
+      }
+    },
+    {
+      "id": "EM004",
+      "explore_id": "E003",
+      "name": "遇到黑道大哥",
+      "description": "你遇到了一位黑道大哥",
+      "mission_type": "choice",
+      "choices": [
+        {
+          "option": "A. 恭敬問好",
+          "result": {
+            "success": true,
+            "exp": 80,
+            "gold": 200,
+            "STR": 2,
+            "message": "大哥對你印象不錯，給了你一些錢"
+          }
+        },
+        {
+          "option": "B. 無視走開",
+          "result": {
+            "success": false,
+            "message": "大哥覺得你不識抬舉，瞪了你一眼"
+          }
+        },
+        {
+          "option": "C. 挑釁大哥",
+          "result": {
+            "success": false,
+            "trigger_battle": true,
+            "enemy": {"monster_id": "M002", "monster_name": "街頭混混", "count": 3},
+            "message": "大哥的小弟圍了上來！"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EM_DISCOVER_V002",
+      "explore_id": "E003",
+      "name": "發現艋舺",
+      "description": "黑道大哥告訴你艋舺這個地方",
+      "mission_type": "discover_village",
+      "village_id": "V002",
+      "village_name": "艋舺",
+      "rewards": {
+        "exp": 100,
+        "gold": 100,
+        "message": "你發現了新村莊：艋舺！"
+      }
+    },
+    {
+      "id": "EM005",
+      "explore_id": "E004",
+      "name": "圖書館的秘密",
+      "description": "你在圖書館發現了一本古書",
+      "mission_type": "stat_check",
+      "required_stat": {"INT": 40},
+      "success_rewards": {
+        "exp": 150,
+        "INT": 3,
+        "items": [
+          {"item_id": "IT_CONSUME_005", "item_name": "經驗書", "quantity": 1}
+        ],
+        "message": "你讀懂了古書的內容，獲得了知識"
+      },
+      "failure_rewards": {
+        "exp": 30,
+        "message": "你看不懂古書的內容"
+      }
+    },
+    {
+      "id": "EM006",
+      "explore_id": "E005",
+      "name": "暗中跟蹤",
+      "description": "你發現有人在跟蹤你",
+      "mission_type": "stat_check",
+      "required_stat": {"AGI": 50},
+      "success_rewards": {
+        "exp": 120,
+        "gold": 300,
+        "AGI": 3,
+        "message": "你成功甩掉了跟蹤者，還偷了他的錢包"
+      },
+      "failure_rewards": {
+        "trigger_battle": true,
+        "enemy": {"monster_id": "M003", "monster_name": "警衛", "count": 2},
+        "message": "你被發現了！"
+      }
+    },
+    {
+      "id": "EM007",
+      "explore_id": "E006",
+      "name": "地獄的考驗",
+      "description": "你遇到了地獄的守門人",
+      "mission_type": "quest_item",
+      "required_item": "IT_MAT_006",
+      "required_item_name": "骷髏的骨頭",
+      "required_quantity": 10,
+      "rewards": {
+        "exp": 200,
+        "gold": 500,
+        "items": [
+          {"item_id": "IT_RARE_001", "item_name": "力量果實", "quantity": 1}
+        ],
+        "message": "守門人收下了骷髏的骨頭，給了你獎勵"
+      }
+    },
+    {
+      "id": "EM008",
+      "explore_id": "E007",
+      "name": "遇到數碼獸",
+      "description": "你遇到了一隻友善的數碼獸",
+      "mission_type": "story",
+      "story": "數碼獸：「歡迎來到數碼世界！這裡充滿了無限可能！」",
+      "rewards": {
+        "exp": 100,
+        "gold": 100,
+        "random_stat": 5,
+        "message": "數碼獸給了你祝福，你感到力量增強了"
+      }
+    },
+    {
+      "id": "EM_DISCOVER_V007",
+      "explore_id": "E001",
+      "name": "遇到喬老師",
+      "description": "你遇到了模型店的喬老師",
+      "mission_type": "discover_village",
+      "village_id": "V007",
+      "village_name": "模型店",
+      "rewards": {
+        "exp": 80,
+        "gold": 80,
+        "message": "喬老師邀請你去他的模型店看看"
+      }
+    }
+  ]
+}

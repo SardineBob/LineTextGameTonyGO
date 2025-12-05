@@ -1,0 +1,131 @@
+{
+  "explores": [
+    {
+      "id": "E001",
+      "name": "村莊周圍",
+      "village_id": "V001",
+      "description": "探索新手村周圍",
+      "ap_cost": 5,
+      "rewards": {
+        "exp": {"min": 20, "max": 40},
+        "gold": {"min": 10, "max": 30}
+      },
+      "encounter_monster_probability": 0.30,
+      "trigger_mission_probability": 0.20,
+      "possible_missions": ["EM001", "EM002"],
+      "possible_monsters": ["M001", "M004"]
+    },
+    {
+      "id": "E002",
+      "name": "神秘森林",
+      "village_id": "V001",
+      "description": "探索神秘的森林",
+      "ap_cost": 5,
+      "rewards": {
+        "exp": {"min": 30, "max": 60},
+        "gold": {"min": 20, "max": 50}
+      },
+      "encounter_monster_probability": 0.40,
+      "trigger_mission_probability": 0.15,
+      "possible_missions": ["EM003"],
+      "possible_monsters": ["M005", "M007"]
+    },
+    {
+      "id": "E003",
+      "name": "街頭巷尾",
+      "village_id": "V002",
+      "description": "探索艋舺的街頭",
+      "ap_cost": 5,
+      "rewards": {
+        "exp": {"min": 35, "max": 70},
+        "gold": {"min": 30, "max": 80},
+        "stat_bonus": {
+          "probability": 0.10,
+          "STR": {"min": 1, "max": 2},
+          "VIT": {"min": 1, "max": 2}
+        }
+      },
+      "encounter_monster_probability": 0.35,
+      "trigger_mission_probability": 0.25,
+      "possible_missions": ["EM004", "EM_DISCOVER_V002"],
+      "possible_monsters": ["M002", "M008"]
+    },
+    {
+      "id": "E004",
+      "name": "校園",
+      "village_id": "V003",
+      "description": "探索成大校園",
+      "ap_cost": 5,
+      "rewards": {
+        "exp": {"min": 40, "max": 80},
+        "gold": {"min": 20, "max": 50},
+        "stat_bonus": {
+          "probability": 0.12,
+          "INT": {"min": 1, "max": 3}
+        }
+      },
+      "encounter_monster_probability": 0.20,
+      "trigger_mission_probability": 0.20,
+      "possible_missions": ["EM005"],
+      "possible_monsters": ["M004"]
+    },
+    {
+      "id": "E005",
+      "name": "暗巷",
+      "village_id": "V004",
+      "description": "探索地下組織的暗巷",
+      "ap_cost": 5,
+      "rewards": {
+        "exp": {"min": 45, "max": 90},
+        "gold": {"min": 40, "max": 100},
+        "stat_bonus": {
+          "probability": 0.12,
+          "AGI": {"min": 1, "max": 3},
+          "DEX": {"min": 1, "max": 2}
+        }
+      },
+      "encounter_monster_probability": 0.30,
+      "trigger_mission_probability": 0.18,
+      "possible_missions": ["EM006"],
+      "possible_monsters": ["M002", "M003"]
+    },
+    {
+      "id": "E006",
+      "name": "地獄邊境",
+      "village_id": "V010",
+      "description": "探索地獄的邊境",
+      "ap_cost": 5,
+      "rewards": {
+        "exp": {"min": 10, "max": 20},
+        "gold": {"min": 5, "max": 15},
+        "stat_bonus": {
+          "probability": 0.05,
+          "LUK": {"min": 1, "max": 1}
+        }
+      },
+      "encounter_monster_probability": 0.50,
+      "trigger_mission_probability": 0.15,
+      "possible_missions": ["EM007"],
+      "possible_monsters": ["M006", "M011", "BOSS002"]
+    },
+    {
+      "id": "E007",
+      "name": "數碼森林",
+      "village_id": "V009",
+      "description": "探索數碼世界的森林",
+      "ap_cost": 5,
+      "rewards": {
+        "exp": {"min": 50, "max": 100},
+        "gold": {"min": 50, "max": 120},
+        "stat_bonus": {
+          "probability": 0.15,
+          "random": true
+        }
+      },
+      "encounter_monster_probability": 0.35,
+      "trigger_mission_probability": 0.20,
+      "possible_missions": ["EM008"],
+      "possible_monsters": ["M004", "M005", "M007"]
+    }
+  ]
+}

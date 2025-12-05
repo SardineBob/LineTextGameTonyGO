@@ -1,0 +1,305 @@
+{
+  "skills": [
+    {
+      "id": "SK001",
+      "name": "重擊",
+      "type": "攻擊技能",
+      "damage_type": "physical",
+      "description": "用力揮擊造成額外傷害",
+      "mp_cost": 10,
+      "cooldown": 2,
+      "effects": {
+        "ATK_bonus": 1.5,
+        "hit_count": 1
+      },
+      "unlock_conditions": {
+        "job_ids": ["J001", "J002", "J006", "J007"],
+        "level": 1
+      }
+    },
+    {
+      "id": "SK002",
+      "name": "火球術",
+      "type": "攻擊技能",
+      "damage_type": "magic",
+      "description": "發射火球造成魔法傷害",
+      "mp_cost": 15,
+      "cooldown": 2,
+      "effects": {
+        "MATK_bonus": 2.0,
+        "hit_count": 1,
+        "element": "fire"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J003", "J008"],
+        "level": 5,
+        "INT": 20
+      }
+    },
+    {
+      "id": "SK003",
+      "name": "閃電術",
+      "type": "攻擊技能",
+      "damage_type": "magic",
+      "description": "召喚閃電攻擊敵人",
+      "mp_cost": 20,
+      "cooldown": 3,
+      "effects": {
+        "MATK_bonus": 2.5,
+        "hit_count": 1,
+        "element": "lightning"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J003", "J008", "J009"],
+        "level": 10,
+        "INT": 30
+      }
+    },
+    {
+      "id": "SK004",
+      "name": "背刺",
+      "type": "攻擊技能",
+      "damage_type": "physical",
+      "description": "從背後攻擊，提高爆擊率",
+      "mp_cost": 12,
+      "cooldown": 2,
+      "effects": {
+        "ATK_bonus": 1.8,
+        "CRIT_bonus": 30,
+        "hit_count": 1
+      },
+      "unlock_conditions": {
+        "job_ids": ["J004", "J011", "J012"],
+        "level": 8,
+        "AGI": 25
+      }
+    },
+    {
+      "id": "SK005",
+      "name": "毒刃",
+      "type": "攻擊技能",
+      "damage_type": "physical",
+      "description": "用毒刃攻擊，造成持續傷害",
+      "mp_cost": 15,
+      "cooldown": 3,
+      "effects": {
+        "ATK_bonus": 1.3,
+        "hit_count": 1,
+        "dot_damage": 10,
+        "dot_turns": 3
+      },
+      "unlock_conditions": {
+        "job_ids": ["J004", "J012"],
+        "level": 15,
+        "AGI": 35,
+        "DEX": 25
+      }
+    },
+    {
+      "id": "SK006",
+      "name": "治療術",
+      "type": "治療技能",
+      "damage_type": "heal",
+      "description": "恢復自己或隊友的生命值",
+      "mp_cost": 20,
+      "cooldown": 1,
+      "effects": {
+        "heal_amount": "INT * 5 + 50",
+        "target": "self_or_ally"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J005", "J010", "J013"],
+        "level": 5,
+        "INT": 15
+      }
+    },
+    {
+      "id": "SK007",
+      "name": "力量祝福",
+      "type": "增益技能",
+      "damage_type": "buff",
+      "description": "提升目標的物理攻擊力",
+      "mp_cost": 15,
+      "cooldown": 3,
+      "effects": {
+        "ATK_bonus": 1.3,
+        "duration": 3,
+        "target": "self_or_ally"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J005", "J013"],
+        "level": 12,
+        "INT": 25
+      }
+    },
+    {
+      "id": "SK008",
+      "name": "防禦強化",
+      "type": "增益技能",
+      "damage_type": "buff",
+      "description": "提升目標的防禦力",
+      "mp_cost": 15,
+      "cooldown": 3,
+      "effects": {
+        "DEF_bonus": 1.5,
+        "MDEF_bonus": 1.3,
+        "duration": 3,
+        "target": "self_or_ally"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J005", "J013"],
+        "level": 15,
+        "VIT": 30
+      }
+    },
+    {
+      "id": "SK009",
+      "name": "斬擊",
+      "type": "攻擊技能",
+      "damage_type": "physical",
+      "description": "快速斬擊",
+      "mp_cost": 8,
+      "cooldown": 1,
+      "effects": {
+        "ATK_bonus": 1.2,
+        "hit_count": 1
+      },
+      "unlock_conditions": {
+        "job_ids": ["J002", "J006", "J007"],
+        "level": 3
+      }
+    },
+    {
+      "id": "SK010",
+      "name": "力劈斬",
+      "type": "攻擊技能",
+      "damage_type": "physical",
+      "description": "用力劈砍造成大量傷害",
+      "mp_cost": 25,
+      "cooldown": 4,
+      "effects": {
+        "ATK_bonus": 2.5,
+        "hit_count": 1
+      },
+      "unlock_conditions": {
+        "job_ids": ["J002", "J006", "J007"],
+        "level": 20,
+        "STR": 50
+      }
+    },
+    {
+      "id": "SK011",
+      "name": "生命吸取",
+      "type": "攻擊技能",
+      "damage_type": "magic",
+      "description": "吸取敵人生命力恢復自己",
+      "mp_cost": 18,
+      "cooldown": 3,
+      "effects": {
+        "MATK_bonus": 1.5,
+        "hit_count": 1,
+        "lifesteal": 0.5
+      },
+      "unlock_conditions": {
+        "job_ids": ["J003", "J008"],
+        "level": 18,
+        "INT": 40
+      }
+    },
+    {
+      "id": "SK012",
+      "name": "毒霧",
+      "type": "攻擊技能",
+      "damage_type": "magic",
+      "description": "釋放毒霧造成持續傷害",
+      "mp_cost": 22,
+      "cooldown": 4,
+      "effects": {
+        "MATK_bonus": 1.2,
+        "hit_count": 1,
+        "dot_damage": 15,
+        "dot_turns": 4,
+        "element": "poison"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J008"],
+        "level": 25,
+        "INT": 60
+      }
+    },
+    {
+      "id": "SK013",
+      "name": "疾風斬",
+      "type": "攻擊技能",
+      "damage_type": "physical",
+      "description": "快速連續攻擊",
+      "mp_cost": 20,
+      "cooldown": 3,
+      "effects": {
+        "ATK_bonus": 0.8,
+        "hit_count": 3
+      },
+      "unlock_conditions": {
+        "job_ids": ["J009", "J011"],
+        "level": 22,
+        "AGI": 55
+      }
+    },
+    {
+      "id": "SK014",
+      "name": "影分身",
+      "type": "增益技能",
+      "damage_type": "buff",
+      "description": "提升閃避率和攻擊速度",
+      "mp_cost": 25,
+      "cooldown": 5,
+      "effects": {
+        "FLEE_bonus": 50,
+        "ASPD_bonus": 1.5,
+        "duration": 3,
+        "target": "self"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J011"],
+        "level": 28,
+        "AGI": 70
+      }
+    },
+    {
+      "id": "SK015",
+      "name": "致命一擊",
+      "type": "攻擊技能",
+      "damage_type": "physical",
+      "description": "必定爆擊的強力攻擊",
+      "mp_cost": 30,
+      "cooldown": 5,
+      "effects": {
+        "ATK_bonus": 2.0,
+        "hit_count": 1,
+        "guaranteed_crit": true
+      },
+      "unlock_conditions": {
+        "job_ids": ["J012"],
+        "level": 30,
+        "LUK": 60
+      }
+    },
+    {
+      "id": "SK016",
+      "name": "冥想",
+      "type": "恢復技能",
+      "damage_type": "heal",
+      "description": "恢復MP",
+      "mp_cost": 0,
+      "cooldown": 5,
+      "effects": {
+        "mp_restore": 50,
+        "target": "self"
+      },
+      "unlock_conditions": {
+        "job_ids": ["J003", "J008", "J009", "J010"],
+        "level": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "trains": [
+    {
+      "id": "T001",
+      "name": "力量訓練",
+      "description": "進行力量訓練，永久提升STR",
+      "ap_cost": 10,
+      "village_ids": ["V001", "V002"],
+      "rewards": {
+        "STR": {"min": 1, "max": 3}
+      },
+      "injury": {
+        "probability": 0.15,
+        "penalty": {
+          "HP_damage": 50,
+          "STR": -1,
+          "message": "訓練時不小心受傷了"
+        }
+      }
+    },
+    {
+      "id": "T002",
+      "name": "敏捷訓練",
+      "description": "進行敏捷訓練，永久提升AGI",
+      "ap_cost": 10,
+      "village_ids": ["V001", "V004"],
+      "rewards": {
+        "AGI": {"min": 1, "max": 3}
+      },
+      "injury": {
+        "probability": 0.18,
+        "penalty": {
+          "HP_damage": 30,
+          "AGI": -1,
+          "message": "訓練時扭傷了腳"
+        }
+      }
+    },
+    {
+      "id": "T003",
+      "name": "體質訓練",
+      "description": "進行體質訓練，永久提升VIT",
+      "ap_cost": 10,
+      "village_ids": ["V001", "V002", "V006"],
+      "rewards": {
+        "VIT": {"min": 1, "max": 3},
+        "HP": {"min": 10, "max": 20}
+      },
+      "injury": {
+        "probability": 0.12,
+        "penalty": {
+          "HP_damage": 40,
+          "VIT": -1,
+          "message": "訓練過度，身體有點不適"
+        }
+      }
+    },
+    {
+      "id": "T004",
+      "name": "智力訓練",
+      "description": "進行智力訓練，永久提升INT",
+      "ap_cost": 10,
+      "village_ids": ["V001", "V003"],
+      "rewards": {
+        "INT": {"min": 1, "max": 3},
+        "MP": {"min": 5, "max": 10}
+      },
+      "injury": {
+        "probability": 0.10,
+        "penalty": {
+          "MP_damage": 20,
+          "INT": -1,
+          "message": "用腦過度，頭很痛"
+        }
+      }
+    },
+    {
+      "id": "T005",
+      "name": "靈巧訓練",
+      "description": "進行靈巧訓練，永久提升DEX",
+      "ap_cost": 10,
+      "village_ids": ["V001", "V004"],
+      "rewards": {
+        "DEX": {"min": 1, "max": 3}
+      },
+      "injury": {
+        "probability": 0.15,
+        "penalty": {
+          "HP_damage": 20,
+          "DEX": -1,
+          "message": "訓練時手指受傷了"
+        }
+      }
+    },
+    {
+      "id": "T006",
+      "name": "幸運訓練",
+      "description": "進行幸運訓練（冥想、祈禱），永久提升LUK",
+      "ap_cost": 10,
+      "village_ids": ["V001"],
+      "rewards": {
+        "LUK": {"min": 1, "max": 2}
+      },
+      "injury": {
+        "probability": 0.20,
+        "penalty": {
+          "LUK": -1,
+          "message": "似乎運氣不太好，訓練失敗了"
+        }
+      }
+    },
+    {
+      "id": "T007",
+      "name": "綜合訓練",
+      "description": "進行綜合訓練，隨機提升一項屬性",
+      "ap_cost": 10,
+      "village_ids": ["V001", "V002", "V003", "V004", "V005", "V006"],
+      "rewards": {
+        "random_stat": {"min": 2, "max": 4}
+      },
+      "injury": {
+        "probability": 0.15,
+        "penalty": {
+          "HP_damage": 40,
+          "random_stat": -1,
+          "message": "訓練時受了點傷"
+        }
+      }
+    },
+    {
+      "id": "T008",
+      "name": "極限訓練",
+      "description": "進行極限訓練，大幅提升屬性但失敗率高",
+      "ap_cost": 10,
+      "village_ids": ["V002", "V006"],
+      "rewards": {
+        "STR": {"min": 3, "max": 5},
+        "VIT": {"min": 2, "max": 4},
+        "HP": {"min": 20, "max": 40}
+      },
+      "injury": {
+        "probability": 0.35,
+        "penalty": {
+          "HP_damage": 100,
+          "STR": -2,
+          "VIT": -2,
+          "message": "極限訓練失敗，身體受了重傷"
+        }
+      }
+    }
+  ]
+}

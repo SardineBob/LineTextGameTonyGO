@@ -1,0 +1,171 @@
+{
+  "villages": [
+    {
+      "id": "V001",
+      "name": "新手村",
+      "description": "一個寧靜的小村莊，是所有冒險者的起點",
+      "is_initial": true,
+      "discover_condition": {
+        "type": "initial",
+        "description": "遊戲開始時的預設村莊"
+      },
+      "theme": "神秘老人介紹這個世界",
+      "features": [
+        "販賣最低等級的治療藥水",
+        "探索與工作獎勵較少",
+        "適合新手玩家"
+      ]
+    },
+    {
+      "id": "V002",
+      "name": "艋舺",
+      "description": "充滿江湖氣息的地方，黑道大哥們的地盤",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "explore",
+        "mission_id": "EM_DISCOVER_V002",
+        "description": "在探索任務中認識黑道大哥後尋獲"
+      },
+      "theme": "黑道大哥類型劇情",
+      "features": [
+        "販賣治療藥水與短暫增加攻擊力的物品",
+        "工作、探索偏向STR、VIT屬性提升",
+        "充滿江湖氣息的任務"
+      ]
+    },
+    {
+      "id": "V003",
+      "name": "成大",
+      "description": "充滿學術氣息的校園",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "job",
+        "required_job": "書呆子",
+        "description": "轉職成書呆子後可尋獲"
+      },
+      "theme": "校園生活",
+      "features": [
+        "販賣短暫增加INT的校園料理",
+        "工作、探索偏向INT屬性提升",
+        "校園相關劇情"
+      ]
+    },
+    {
+      "id": "V004",
+      "name": "地下組織",
+      "description": "隱藏在暗處的神秘組織",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "job",
+        "required_job": "小偷",
+        "description": "轉職成小偷後可尋獲"
+      },
+      "theme": "忍者的故事",
+      "features": [
+        "販賣短暫增加AGI、LUK、DEX的藥物",
+        "工作、探索偏向AGI、LUK、DEX屬性提升",
+        "忍者相關劇情"
+      ]
+    },
+    {
+      "id": "V005",
+      "name": "日式咖啡店",
+      "description": "充滿日式風情的咖啡店",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "job",
+        "required_job": "女僕",
+        "description": "轉職成女僕後可尋獲"
+      },
+      "theme": "日式女僕與宅男的故事",
+      "features": [
+        "販賣短暫增加INT、AGI的食物或料理",
+        "工作、探索偏向AGI、INT屬性提升",
+        "女僕咖啡店劇情"
+      ]
+    },
+    {
+      "id": "V006",
+      "name": "三軍總醫院",
+      "description": "設備完善的大型醫院",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "job",
+        "required_job": "小護士",
+        "description": "轉職成小護士後可尋獲"
+      },
+      "theme": "醫院故事情節",
+      "features": [
+        "販賣最高等級的治療藥水",
+        "工作、探索偏向INT、LUK、VIT屬性提升",
+        "醫療相關劇情"
+      ]
+    },
+    {
+      "id": "V007",
+      "name": "模型店",
+      "description": "喬老師的模型店，充滿各種模型",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "explore",
+        "mission_id": "EM_DISCOVER_V007",
+        "description": "在探索任務中認識喬老師後尋獲"
+      },
+      "theme": "模型店故事",
+      "features": [
+        "販賣增加各種能力的模型",
+        "模型相關劇情"
+      ]
+    },
+    {
+      "id": "V008",
+      "name": "菜市場",
+      "description": "熱鬧的傳統市場",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "random_explore",
+        "probability": 0.05,
+        "description": "隨機探索時有機會尋獲"
+      },
+      "theme": "老人、菜市場平日生活",
+      "features": [
+        "販賣各式蔬菜(治療HP、MP、AP，但治療量較小)",
+        "平民生活劇情"
+      ]
+    },
+    {
+      "id": "V009",
+      "name": "數碼世界",
+      "description": "神秘的數碼世界",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "item",
+        "required_item": "IT_SPECIAL_001",
+        "item_name": "數碼暴龍機",
+        "description": "擁有數碼暴龍機道具後，隨機探索可尋獲"
+      },
+      "theme": "數碼寶貝",
+      "features": [
+        "販賣可以轉變特質的徽章道具",
+        "數碼寶貝相關劇情"
+      ]
+    },
+    {
+      "id": "V010",
+      "name": "地獄",
+      "description": "死亡後來到的地方",
+      "is_initial": false,
+      "discover_condition": {
+        "type": "death_count",
+        "required_count": 5,
+        "description": "戰鬥失敗死亡超過5次後尋獲"
+      },
+      "theme": "地獄",
+      "features": [
+        "沒有商店",
+        "探索、工作獎勵極少",
+        "有機會獲得地獄專屬特別道具"
+      ]
+    }
+  ]
+}
